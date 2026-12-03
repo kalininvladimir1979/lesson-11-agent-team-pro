@@ -1,0 +1,41 @@
+[
+  {
+    "question": "Что входит в программу?",
+    "answer": "Программа включает групповые занятия.",
+    "fallback_reason": "missing_key",
+    "links": [
+      {
+        "clause_id": "2.1",
+        "quote": "В программу входят групповые занятия.",
+        "source_id": "PUB-01",
+        "version": 1
+      }
+    ],
+    "model": "qwen2.5:3b",
+    "route": "Ollama · резерв"
+  },
+  {
+    "question": "Что за договор есть со мной?",
+    "answer": "У вас заключён договор CTR-101.",
+    "links": [
+      {
+        "source_id": "CTR-101",
+        "version": 1
+      }
+    ],
+    "model": "qwen2.5:3b",
+    "route": "Ollama · данные профиля"
+  },
+  {
+    "question": "Какая у меня программа по договру?",
+    "answer": "Ваша программа обучения: «Практика ИИ».",
+    "links": [
+      {
+        "source_id": "PUB-01",
+        "version": 1
+      }
+    ],
+    "model": "qwen2.5:3b",
+    "route": "Ollama · данные профиля"
+  }
+]

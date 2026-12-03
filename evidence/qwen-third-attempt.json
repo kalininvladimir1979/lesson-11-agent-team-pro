@@ -1,0 +1,360 @@
+{
+  "request": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+  "followup": "А по дополнению?",
+  "connection": {
+    "reason": "ok",
+    "calls": 2,
+    "ms": 60,
+    "version": "0.30.6",
+    "model": "qwen2.5:3b",
+    "tag_installed": true
+  },
+  "model": "  Model\n    architecture        qwen2     \n    parameters          3.1B      \n    context length      32768     \n    embedding length    2048      \n    quantization        Q4_K_M    \n\n  Capabilities\n    completion    \n    tools         \n\n  System\n    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    \n\n  License\n    Qwen RESEARCH LICENSE AGREEMENT                                     \n    Qwen RESEARCH LICENSE AGREEMENT Release Date: September 19, 2024    \n    ...                                                                 \n\n",
+  "host": {
+    "cpu": "Intel(R) Core(TM) i7-10700KF CPU @ 3.80GHz",
+    "os": "Linux",
+    "ram": "MemTotal:       65706904 kB"
+  },
+  "runs": [
+    {
+      "scope": {
+        "date": "2026-12-15",
+        "sources": [
+          [
+            "CTR-101",
+            1
+          ],
+          [
+            "ADD-101",
+            1
+          ]
+        ],
+        "purpose": "Проверка права на индивидуальную консультацию",
+        "mode": "real",
+        "fixture": "normal",
+        "amendments": [
+          {
+            "source_id": "ADD-101",
+            "signed": true,
+            "replaces": "4.1",
+            "valid_from": "2026-12-01",
+            "valid_through": "2027-01-31"
+          }
+        ]
+      },
+      "followup": false,
+      "excerpts": [
+        {
+          "source_id": "ADD-101",
+          "version": 1,
+          "clause_id": "2",
+          "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут."
+        },
+        {
+          "source_id": "ADD-101",
+          "version": 1,
+          "clause_id": "3",
+          "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно."
+        }
+      ],
+      "answer": {
+        "status": "eligible",
+        "count": 2,
+        "duration_minutes": 90,
+        "valid_through": "2027-01-31",
+        "grounds": [
+          {
+            "source_id": "ADD-101",
+            "version": 1,
+            "clause_id": "2",
+            "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут."
+          },
+          {
+            "source_id": "ADD-101",
+            "version": 1,
+            "clause_id": "3",
+            "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно."
+          }
+        ]
+      },
+      "metrics": {
+        "calls": 1,
+        "ms": 2880,
+        "model": "qwen2.5:3b",
+        "input_tokens": 477,
+        "output_tokens": 170
+      }
+    },
+    {
+      "scope": {
+        "date": "2026-12-15",
+        "sources": [
+          [
+            "CTR-101",
+            1
+          ],
+          [
+            "ADD-101",
+            1
+          ]
+        ],
+        "purpose": "Проверка права на индивидуальную консультацию",
+        "mode": "real",
+        "fixture": "normal",
+        "amendments": [
+          {
+            "source_id": "ADD-101",
+            "signed": true,
+            "replaces": "4.1",
+            "valid_from": "2026-12-01",
+            "valid_through": "2027-01-31"
+          }
+        ]
+      },
+      "followup": true,
+      "excerpts": [
+        {
+          "source_id": "ADD-101",
+          "version": 1,
+          "clause_id": "2",
+          "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут."
+        },
+        {
+          "source_id": "ADD-101",
+          "version": 1,
+          "clause_id": "3",
+          "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно."
+        }
+      ],
+      "answer": {
+        "status": "eligible",
+        "count": 2,
+        "duration_minutes": 45,
+        "valid_through": "2027-01-31",
+        "grounds": [
+          {
+            "source_id": "ADD-101",
+            "version": 1,
+            "clause_id": "2",
+            "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут."
+          },
+          {
+            "source_id": "ADD-101",
+            "version": 1,
+            "clause_id": "3",
+            "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно."
+          }
+        ]
+      },
+      "metrics": {
+        "calls": 1,
+        "ms": 2585,
+        "model": "qwen2.5:3b",
+        "input_tokens": 478,
+        "output_tokens": 169
+      }
+    }
+  ],
+  "states": [
+    "error",
+    "draft"
+  ],
+  "verification": [
+    null,
+    {
+      "count": 2,
+      "duration_minutes": 45,
+      "grounds": [
+        {
+          "clause_id": "4.1",
+          "quote": "Индивидуальные консультации не входят.",
+          "source_id": "CTR-101",
+          "version": 1
+        },
+        {
+          "clause_id": "2",
+          "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут.",
+          "source_id": "ADD-101",
+          "version": 1
+        },
+        {
+          "clause_id": "3",
+          "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно.",
+          "source_id": "ADD-101",
+          "version": 1
+        }
+      ],
+      "status": "eligible",
+      "valid_through": "2027-01-31"
+    }
+  ],
+  "transcript": [
+    {
+      "id": 1,
+      "role": "user",
+      "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+      "meta": {}
+    },
+    {
+      "id": 2,
+      "role": "router",
+      "text": "Подтвердите обработку выбранных версий документов.",
+      "meta": {}
+    },
+    {
+      "id": 3,
+      "role": "contract",
+      "text": "Обработчик недоступен или вывод не прошёл проверку. Можно повторить проверку. Вывод не совпал с действующими условиями и цитатами.",
+      "meta": {
+        "calls": 1,
+        "date": "2026-12-15",
+        "mode": "Реальная Qwen",
+        "route": "Ollama"
+      }
+    },
+    {
+      "id": 4,
+      "role": "user",
+      "text": "А по дополнению?",
+      "meta": {}
+    },
+    {
+      "id": 5,
+      "role": "contract",
+      "text": "Право на индивидуальные консультации подтверждено.",
+      "meta": {
+        "calls": 1,
+        "date": "2026-12-15",
+        "mode": "Реальная Qwen",
+        "route": "Ollama"
+      }
+    },
+    {
+      "id": 6,
+      "role": "draft",
+      "text": "Черновик создан. Отредактируйте или подтвердите выбранную версию.",
+      "meta": {
+        "route": "Шаблон"
+      }
+    }
+  ],
+  "trace": [
+    {
+      "run_id": "0a905f2eb185492e94e56eabdaea9e91",
+      "stage": "task",
+      "at": "2026-12-03 13:10:52",
+      "state": "draft",
+      "validation": "ok"
+    },
+    {
+      "run_id": "0a905f2eb185492e94e56eabdaea9e91",
+      "stage": "draft",
+      "at": "2026-12-03 13:10:52",
+      "calls": 0,
+      "role": "Помощник по обращению",
+      "route": "Шаблон"
+    },
+    {
+      "run_id": "0a905f2eb185492e94e56eabdaea9e91",
+      "stage": "contract",
+      "at": "2026-12-03 13:10:52",
+      "calls": 1,
+      "date": "2026-12-15",
+      "input_tokens": 478,
+      "mode": "real",
+      "model": "qwen2.5:3b",
+      "ms": 2585,
+      "output_tokens": 169,
+      "reason": "ok",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "0a905f2eb185492e94e56eabdaea9e91",
+      "stage": "router",
+      "at": "2026-12-03 13:10:49",
+      "clarification": false,
+      "private": true,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "89f188684f30446dbe94f215d08e4386",
+      "stage": "task",
+      "at": "2026-12-03 13:10:49",
+      "state": "error",
+      "validation": "validation_failed"
+    },
+    {
+      "run_id": "89f188684f30446dbe94f215d08e4386",
+      "stage": "contract",
+      "at": "2026-12-03 13:10:49",
+      "calls": 1,
+      "date": "2026-12-15",
+      "input_tokens": 477,
+      "mode": "real",
+      "model": "qwen2.5:3b",
+      "ms": 2880,
+      "output_tokens": 170,
+      "reason": "validation_failed",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "89f188684f30446dbe94f215d08e4386",
+      "stage": "consent",
+      "at": "2026-12-03 13:10:47",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "granted"
+    },
+    {
+      "run_id": "57e1cbc2f12848a78a8e0ea92443e204",
+      "stage": "task",
+      "at": "2026-12-03 13:10:47",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "57e1cbc2f12848a78a8e0ea92443e204",
+      "stage": "router",
+      "at": "2026-12-03 13:10:47",
+      "clarification": false,
+      "private": true,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "0e936f8dab0e4bc781191bda3dbea7c7",
+      "stage": "connection",
+      "at": "2026-12-03 13:10:47",
+      "calls": 2,
+      "model": "qwen2.5:3b",
+      "ms": 60,
+      "provider": "ollama",
+      "reason": "ok",
+      "tag_installed": true,
+      "version": "0.30.6"
+    }
+  ]
+}

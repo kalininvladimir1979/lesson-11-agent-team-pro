@@ -1,0 +1,1 @@
+Screenshots: 18. Responsive widths 320, 390, 768, 1440. Browser page errors: 0.

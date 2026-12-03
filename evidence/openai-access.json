@@ -1,0 +1,8 @@
+{
+  "state": "ready",
+  "model": "gpt-4.1-mini",
+  "calls": 1,
+  "ms": 1552,
+  "channel": "local_proxy",
+  "checked_at": "2026-12-03T15:12:09.598592+00:00"
+}

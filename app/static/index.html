@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Помощник учебного центра</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/ui.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К основному содержимому</a>
+  <div class="top-shell"><header class="top">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">✳</span><span>Учебный центр<small>Практика ИИ</small></span></a>
+    <nav aria-label="Разделы приложения"><a href="/">Чат</a><a href="/adminvk">Админка</a><a href="/dev">Консоль</a></nav>
+    <div class="userbar"><button class="quiet icon" id="theme" aria-label="Переключить тему" title="Переключить тему">◐</button><span id="profile"></span></div>
+  </header></div>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+  <main id="main" tabindex="-1"><p class="boot">Загрузка приложения…</p></main>
+  <dialog id="auth"></dialog>
+</body>
+</html>

@@ -1,0 +1,1245 @@
+{
+  "mode": "pro",
+  "transport": "isolated lesson fixtures; no provider traffic",
+  "scenarios": [
+    {
+      "name": "Подтверждённое право и черновик",
+      "before": {
+        "state": "consent",
+        "status": "Подтвердите обработку выбранных версий документов.",
+        "messages": [
+          {
+            "id": 1,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 2,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      },
+      "after": {
+        "state": "confirmed",
+        "status": "Подтверждённая версия сохранена в приложении.",
+        "messages": [
+          {
+            "id": 1,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 2,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 3,
+            "role": "contract",
+            "text": "Право на индивидуальные консультации подтверждено. Доступно: 2 × 45 мин. Срок — до 31.01.2027 включительно.",
+            "meta": {
+              "calls": 1,
+              "date": "2026-12-15",
+              "model": "Проверка Pro · тестовый ответ",
+              "model_note": null,
+              "outline": [],
+              "route": "Ollama"
+            }
+          },
+          {
+            "id": 4,
+            "role": "draft",
+            "text": "Черновик создан. Отредактируйте или подтвердите выбранную версию.",
+            "meta": {
+              "route": "Шаблон"
+            }
+          },
+          {
+            "id": 5,
+            "role": "draft",
+            "text": "Изменения сохранены как новая версия.",
+            "meta": {}
+          },
+          {
+            "id": 6,
+            "role": "draft",
+            "text": "Подтверждённая версия сохранена в приложении. Версия 2.",
+            "meta": {}
+          }
+        ],
+        "drafts": [
+          {
+            "version": 2,
+            "body": "Кому: Учебный центр\nТема: Запрос на индивидуальную консультацию\n\nЗдравствуйте! Прошу предоставить одну индивидуальную консультацию. Продолжительность консультации — 45 минут.\nОснование: ADD-101, версия 1, пункт 2.\nУчебная правка.",
+            "stale": 0,
+            "confirmed": 1796310873
+          },
+          {
+            "version": 1,
+            "body": "Кому: Учебный центр\nТема: Запрос на индивидуальную консультацию\n\nЗдравствуйте! Прошу предоставить одну индивидуальную консультацию. Продолжительность консультации — 45 минут.\nОснование: ADD-101, версия 1, пункт 2.",
+            "stale": 0,
+            "confirmed": null
+          }
+        ],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": true,
+          "result": {
+            "count": 2,
+            "duration_minutes": 45,
+            "grounds": [
+              {
+                "clause_id": "4.1",
+                "quote": "Индивидуальные консультации не входят.",
+                "source_id": "CTR-101",
+                "version": 1
+              },
+              {
+                "clause_id": "2",
+                "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут.",
+                "source_id": "ADD-101",
+                "version": 1
+              },
+              {
+                "clause_id": "3",
+                "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно.",
+                "source_id": "ADD-101",
+                "version": 1
+              }
+            ],
+            "status": "eligible",
+            "valid_through": "2027-01-31"
+          },
+          "preferences": {},
+          "calls": 1,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      }
+    },
+    {
+      "name": "Консультации не входят",
+      "before": {
+        "state": "consent",
+        "status": "Подтвердите обработку выбранных версий документов.",
+        "messages": [
+          {
+            "id": 7,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 8,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-102",
+              "title": "Договор CTR-102",
+              "version": 1,
+              "kind": "contract"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-102",
+              "title": "Договор CTR-102"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      },
+      "after": {
+        "state": "ineligible",
+        "status": "Индивидуальные консультации по действующим условиям не входят. Уточните у учебного центра возможность изменить условия.",
+        "messages": [
+          {
+            "id": 7,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 8,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 9,
+            "role": "contract",
+            "text": "Индивидуальные консультации по действующим условиям не входят. Уточните у учебного центра возможность изменить условия.",
+            "meta": {
+              "calls": 1,
+              "date": "2026-12-15",
+              "model": "Проверка Pro · тестовый ответ",
+              "model_note": null,
+              "outline": [],
+              "route": "Ollama"
+            }
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-102",
+              "title": "Договор CTR-102",
+              "version": 1,
+              "kind": "contract"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-102",
+              "title": "Договор CTR-102"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": true,
+          "result": {
+            "count": 0,
+            "duration_minutes": 0,
+            "grounds": [
+              {
+                "clause_id": "4.1",
+                "quote": "Индивидуальные консультации не входят.",
+                "source_id": "CTR-102",
+                "version": 1
+              }
+            ],
+            "status": "ineligible",
+            "valid_through": null
+          },
+          "preferences": {},
+          "calls": 1,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      }
+    },
+    {
+      "name": "Отказ и повтор",
+      "before": {
+        "state": "declined",
+        "status": "Обработка остановлена. Чтобы вернуться к поручению, запросите обработку и заново подтвердите согласие.",
+        "messages": [
+          {
+            "id": 10,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 11,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 12,
+            "role": "router",
+            "text": "Обработка остановлена. Чтобы вернуться к поручению, запросите обработку и заново подтвердите согласие.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      },
+      "after": {
+        "state": "consent",
+        "status": "Подтвердите обработку выбранных версий документов.",
+        "messages": [
+          {
+            "id": 10,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 11,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 12,
+            "role": "router",
+            "text": "Обработка остановлена. Чтобы вернуться к поручению, запросите обработку и заново подтвердите согласие.",
+            "meta": {}
+          },
+          {
+            "id": 13,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      }
+    },
+    {
+      "name": "Уточнение по дополнению и продолжение",
+      "before": {
+        "state": "consent",
+        "status": "Подтвердите обработку выбранных версий документов.",
+        "messages": [
+          {
+            "id": 14,
+            "role": "user",
+            "text": "Проверь, доступны ли мне индивидуальные консультации по договору.",
+            "meta": {}
+          },
+          {
+            "id": 15,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": false
+        }
+      },
+      "after": {
+        "state": "draft",
+        "status": "Черновик создан. Отредактируйте или подтвердите выбранную версию.",
+        "messages": [
+          {
+            "id": 14,
+            "role": "user",
+            "text": "Проверь, доступны ли мне индивидуальные консультации по договору.",
+            "meta": {}
+          },
+          {
+            "id": 15,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 16,
+            "role": "contract",
+            "text": "Право на индивидуальные консультации подтверждено. Доступно: 2 × 45 мин. Срок — до 31.01.2027 включительно.",
+            "meta": {
+              "calls": 1,
+              "date": "2026-12-15",
+              "model": "Проверка Pro · тестовый ответ",
+              "model_note": null,
+              "outline": [],
+              "route": "Ollama"
+            }
+          },
+          {
+            "id": 17,
+            "role": "user",
+            "text": "А по дополнению?",
+            "meta": {}
+          },
+          {
+            "id": 18,
+            "role": "contract",
+            "text": "Право на индивидуальные консультации подтверждено. Доступно: 2 × 45 мин. Срок — до 31.01.2027 включительно.",
+            "meta": {
+              "calls": 1,
+              "date": "2026-12-15",
+              "model": "Проверка Pro · тестовый ответ",
+              "model_note": null,
+              "outline": [],
+              "route": "Ollama"
+            }
+          },
+          {
+            "id": 19,
+            "role": "user",
+            "text": "Тогда составь запрос.",
+            "meta": {}
+          },
+          {
+            "id": 20,
+            "role": "router",
+            "text": "Черновик создан. Отредактируйте или подтвердите выбранную версию.",
+            "meta": {}
+          }
+        ],
+        "drafts": [
+          {
+            "version": 1,
+            "body": "Кому: Учебный центр\nТема: Запрос на индивидуальную консультацию\n\nЗдравствуйте! Прошу предоставить одну индивидуальную консультацию. Продолжительность консультации — 45 минут.\nОснование: ADD-101, версия 1, пункт 2.",
+            "stale": 0,
+            "confirmed": null
+          }
+        ],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": true,
+          "result": {
+            "count": 2,
+            "duration_minutes": 45,
+            "grounds": [
+              {
+                "clause_id": "4.1",
+                "quote": "Индивидуальные консультации не входят.",
+                "source_id": "CTR-101",
+                "version": 1
+              },
+              {
+                "clause_id": "2",
+                "quote": "Взамен пункта 4.1 договора предоставляются две индивидуальные консультации по 45 минут.",
+                "source_id": "ADD-101",
+                "version": 1
+              },
+              {
+                "clause_id": "3",
+                "quote": "Дополнение действует с 1 декабря 2026 года по 31 января 2027 года включительно.",
+                "source_id": "ADD-101",
+                "version": 1
+              }
+            ],
+            "status": "eligible",
+            "valid_through": "2027-01-31"
+          },
+          "preferences": {},
+          "calls": 2,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      }
+    },
+    {
+      "name": "Неполный комплект документов",
+      "before": {
+        "state": "consent",
+        "status": "Подтвердите обработку выбранных версий документов.",
+        "messages": [
+          {
+            "id": 21,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 22,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 2,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      },
+      "after": {
+        "state": "insufficient_data",
+        "status": "Недостаточно данных. Уточните комплект документов у учебного центра.",
+        "messages": [
+          {
+            "id": 21,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 22,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 23,
+            "role": "contract",
+            "text": "Недостаточно данных. Уточните комплект документов у учебного центра.",
+            "meta": {
+              "calls": 1,
+              "date": "2026-12-15",
+              "model": "Проверка Pro · тестовый ответ",
+              "model_note": null,
+              "outline": [],
+              "route": "Ollama"
+            }
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 2,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · тестовые ответы",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": true,
+          "has_consent": true,
+          "result": {
+            "count": 0,
+            "duration_minutes": 0,
+            "grounds": [
+              {
+                "clause_id": "4.1",
+                "quote": "Индивидуальные консультации не входят.",
+                "source_id": "CTR-101",
+                "version": 1
+              }
+            ],
+            "status": "insufficient_data",
+            "valid_through": null
+          },
+          "preferences": {},
+          "calls": 1,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      }
+    },
+    {
+      "name": "Недоступность закрытого обработчика",
+      "before": {
+        "state": "consent",
+        "status": "Подтвердите обработку выбранных версий документов.",
+        "messages": [
+          {
+            "id": 1,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 2,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · недоступность Qwen",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": false,
+          "has_consent": false,
+          "result": null,
+          "preferences": {},
+          "calls": 0,
+          "stop_reason": null,
+          "want_draft": true
+        }
+      },
+      "after": {
+        "state": "error",
+        "status": "Обработчик недоступен или вывод не прошёл проверку. Можно повторить проверку.",
+        "messages": [
+          {
+            "id": 1,
+            "role": "user",
+            "text": "Проверь, есть ли у меня индивидуальные консультации по договору и дополнению. Если есть, помоги составить запрос на консультацию.",
+            "meta": {}
+          },
+          {
+            "id": 2,
+            "role": "router",
+            "text": "Подтвердите обработку выбранных версий документов.",
+            "meta": {}
+          },
+          {
+            "id": 3,
+            "role": "contract",
+            "text": "Обработчик недоступен или вывод не прошёл проверку. Можно повторить проверку. Соединение с обработчиком недоступно.",
+            "meta": {
+              "calls": 1,
+              "date": "2026-12-15",
+              "model": null,
+              "model_note": "Ошибка проверки · qwen2.5:3b",
+              "outline": [],
+              "route": "Ollama"
+            }
+          }
+        ],
+        "drafts": [],
+        "task": {
+          "sources": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101",
+              "version": 1,
+              "kind": "contract"
+            },
+            {
+              "code": "ADD-101",
+              "title": "Подписанное дополнение ADD-101",
+              "version": 1,
+              "kind": "addendum"
+            }
+          ],
+          "contracts": [
+            {
+              "code": "CTR-101",
+              "title": "Договор CTR-101"
+            }
+          ],
+          "contract": null,
+          "mode": "Учебный стенд PRO · недоступность Qwen",
+          "date": "2026-12-15",
+          "purpose": "Проверка права на индивидуальную консультацию",
+          "can_retry": true,
+          "has_consent": true,
+          "result": null,
+          "preferences": {},
+          "calls": 1,
+          "stop_reason": "unreachable",
+          "want_draft": true
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "run_id": "16125842300e4da79921d17050744c5a",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "state": "insufficient_data",
+      "validation": "ok"
+    },
+    {
+      "run_id": "16125842300e4da79921d17050744c5a",
+      "stage": "contract",
+      "at": "2026-12-03 15:14:33",
+      "calls": 1,
+      "date": "2026-12-15",
+      "model": "Проверка Pro · тестовый ответ",
+      "ms": 0,
+      "reason": "ok",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 2
+        }
+      ]
+    },
+    {
+      "run_id": "16125842300e4da79921d17050744c5a",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "granted"
+    },
+    {
+      "run_id": "7156991209984a1fba84b7a9ab97961d",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "7156991209984a1fba84b7a9ab97961d",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "4c3cd0729c644d598f367d58b382a336",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "draft"
+    },
+    {
+      "run_id": "4c3cd0729c644d598f367d58b382a336",
+      "stage": "draft",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Помощник по обращению",
+      "route": "Шаблон"
+    },
+    {
+      "run_id": "4c3cd0729c644d598f367d58b382a336",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "8037637312674799a84026acbbaf97a5",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "state": "eligible",
+      "validation": "ok"
+    },
+    {
+      "run_id": "8037637312674799a84026acbbaf97a5",
+      "stage": "contract",
+      "at": "2026-12-03 15:14:33",
+      "calls": 1,
+      "date": "2026-12-15",
+      "model": "Проверка Pro · тестовый ответ",
+      "ms": 0,
+      "reason": "ok",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "8037637312674799a84026acbbaf97a5",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "c433dd471d07452ca9095ccc7477a8ae",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "state": "eligible",
+      "validation": "ok"
+    },
+    {
+      "run_id": "c433dd471d07452ca9095ccc7477a8ae",
+      "stage": "contract",
+      "at": "2026-12-03 15:14:33",
+      "calls": 1,
+      "date": "2026-12-15",
+      "model": "Проверка Pro · тестовый ответ",
+      "ms": 0,
+      "reason": "ok",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "c433dd471d07452ca9095ccc7477a8ae",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "granted"
+    },
+    {
+      "run_id": "38c53746c7ad4e06ab14665e0acedd1c",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "38c53746c7ad4e06ab14665e0acedd1c",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "c4c90c92e3ed4a318ad1b5c9cb0f4e6d",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "consent"
+    },
+    {
+      "run_id": "8eee3516a2804078a629110c645e99cc",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "declined"
+    },
+    {
+      "run_id": "a9be7ed669ee4258a192521e0fe214ea",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "a9be7ed669ee4258a192521e0fe214ea",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "68d1582f59244610ad5b93afeee1d80a",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "state": "ineligible",
+      "validation": "ok"
+    },
+    {
+      "run_id": "68d1582f59244610ad5b93afeee1d80a",
+      "stage": "contract",
+      "at": "2026-12-03 15:14:33",
+      "calls": 1,
+      "date": "2026-12-15",
+      "model": "Проверка Pro · тестовый ответ",
+      "ms": 0,
+      "reason": "ok",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "68d1582f59244610ad5b93afeee1d80a",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "granted"
+    },
+    {
+      "run_id": "9b48e1740581401297457418405b1e85",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "9b48e1740581401297457418405b1e85",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "a211192b4d9a405a944276c1df9a5b76",
+      "stage": "confirmation",
+      "at": "2026-12-03 15:14:33",
+      "state": "confirmed",
+      "version": 2
+    },
+    {
+      "run_id": "7a60908dc2864d69960154f459b844b6",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "state": "draft",
+      "validation": "ok"
+    },
+    {
+      "run_id": "7a60908dc2864d69960154f459b844b6",
+      "stage": "draft",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Помощник по обращению",
+      "route": "Шаблон"
+    },
+    {
+      "run_id": "7a60908dc2864d69960154f459b844b6",
+      "stage": "contract",
+      "at": "2026-12-03 15:14:33",
+      "calls": 1,
+      "date": "2026-12-15",
+      "model": "Проверка Pro · тестовый ответ",
+      "ms": 0,
+      "reason": "ok",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "7a60908dc2864d69960154f459b844b6",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "granted"
+    },
+    {
+      "run_id": "ca47a541873b4025a761f230cb313e6f",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "ca47a541873b4025a761f230cb313e6f",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "580331c143f748e78a15bf4a73b1ad8e",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "state": "error",
+      "validation": "unreachable"
+    },
+    {
+      "run_id": "580331c143f748e78a15bf4a73b1ad8e",
+      "stage": "contract",
+      "at": "2026-12-03 15:14:33",
+      "calls": 1,
+      "date": "2026-12-15",
+      "ms": 0,
+      "reason": "unreachable",
+      "role": "Специалист по договору",
+      "route": "Ollama",
+      "sources": [
+        {
+          "type": "contract",
+          "version": 1
+        },
+        {
+          "type": "addendum",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "580331c143f748e78a15bf4a73b1ad8e",
+      "stage": "consent",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "role": "Маршрутизатор",
+      "state": "granted"
+    },
+    {
+      "run_id": "478e9dd9454d459ab3f875fcf6579788",
+      "stage": "task",
+      "at": "2026-12-03 15:14:33",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "478e9dd9454d459ab3f875fcf6579788",
+      "stage": "router",
+      "at": "2026-12-03 15:14:33",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": false,
+      "role": "Маршрутизатор"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "events": [
+    {
+      "run_id": "e9056b82e17d488fb80c20292c41a103",
+      "stage": "comparison",
+      "at": "2026-12-03 15:12:30",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "cited_clauses": [
+        {
+          "clause_id": "2.1",
+          "source_id": "PUB-01",
+          "version": 1
+        },
+        {
+          "clause_id": "3.2",
+          "source_id": "PUB-01",
+          "version": 1
+        }
+      ],
+      "context_chars": 291,
+      "contract": true,
+      "groups": true,
+      "index": 6,
+      "input_tokens": 204,
+      "max_output": 700,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 2802,
+      "output_tokens": 54,
+      "reason": "ok",
+      "references": true,
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "variant": "B"
+    },
+    {
+      "run_id": "e9056b82e17d488fb80c20292c41a103",
+      "stage": "comparison",
+      "at": "2026-12-03 15:12:28",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "cited_clauses": [
+        {
+          "clause_id": "2.1",
+          "source_id": "PUB-01",
+          "version": 1
+        },
+        {
+          "clause_id": "3.2",
+          "source_id": "PUB-01",
+          "version": 1
+        }
+      ],
+      "context_chars": 903,
+      "contract": true,
+      "groups": true,
+      "index": 5,
+      "input_tokens": 399,
+      "max_output": 700,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 2088,
+      "output_tokens": 68,
+      "reason": "ok",
+      "references": true,
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "variant": "A"
+    },
+    {
+      "run_id": "e9056b82e17d488fb80c20292c41a103",
+      "stage": "comparison",
+      "at": "2026-12-03 15:12:26",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "cited_clauses": [
+        {
+          "clause_id": "2.1",
+          "source_id": "PUB-01",
+          "version": 1
+        },
+        {
+          "clause_id": "3.2",
+          "source_id": "PUB-01",
+          "version": 1
+        }
+      ],
+      "context_chars": 291,
+      "contract": true,
+      "groups": true,
+      "index": 4,
+      "input_tokens": 204,
+      "max_output": 700,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 3099,
+      "output_tokens": 61,
+      "reason": "ok",
+      "references": true,
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "variant": "B"
+    },
+    {
+      "run_id": "e9056b82e17d488fb80c20292c41a103",
+      "stage": "comparison",
+      "at": "2026-12-03 15:12:22",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "cited_clauses": [
+        {
+          "clause_id": "2.1",
+          "source_id": "PUB-01",
+          "version": 1
+        },
+        {
+          "clause_id": "3.2",
+          "source_id": "PUB-01",
+          "version": 1
+        }
+      ],
+      "context_chars": 903,
+      "contract": true,
+      "groups": true,
+      "index": 3,
+      "input_tokens": 399,
+      "max_output": 700,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 2466,
+      "output_tokens": 68,
+      "reason": "ok",
+      "references": true,
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "variant": "A"
+    },
+    {
+      "run_id": "e9056b82e17d488fb80c20292c41a103",
+      "stage": "comparison",
+      "at": "2026-12-03 15:12:20",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "cited_clauses": [
+        {
+          "clause_id": "2.1",
+          "source_id": "PUB-01",
+          "version": 1
+        },
+        {
+          "clause_id": "3.2",
+          "source_id": "PUB-01",
+          "version": 1
+        }
+      ],
+      "context_chars": 291,
+      "contract": true,
+      "groups": true,
+      "index": 2,
+      "input_tokens": 204,
+      "max_output": 700,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 2846,
+      "output_tokens": 61,
+      "reason": "ok",
+      "references": true,
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "variant": "B"
+    },
+    {
+      "run_id": "e9056b82e17d488fb80c20292c41a103",
+      "stage": "comparison",
+      "at": "2026-12-03 15:12:17",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "cited_clauses": [
+        {
+          "clause_id": "2.1",
+          "source_id": "PUB-01",
+          "version": 1
+        },
+        {
+          "clause_id": "3.2",
+          "source_id": "PUB-01",
+          "version": 1
+        }
+      ],
+      "context_chars": 903,
+      "contract": true,
+      "groups": true,
+      "index": 1,
+      "input_tokens": 399,
+      "max_output": 700,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 2292,
+      "output_tokens": 68,
+      "reason": "ok",
+      "references": true,
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "variant": "A"
+    },
+    {
+      "run_id": "1741f12856e34267b3db619c59c23557",
+      "stage": "public",
+      "at": "2026-12-03 15:12:15",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "input_tokens": 144,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 1639,
+      "output_tokens": 26,
+      "reason": "references_valid",
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "sources": [
+        {
+          "clause": "2.1",
+          "type": "public",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "1741f12856e34267b3db619c59c23557",
+      "stage": "task",
+      "at": "2026-12-03 15:12:13",
+      "calls": 0,
+      "state": "consent"
+    },
+    {
+      "run_id": "1741f12856e34267b3db619c59c23557",
+      "stage": "router",
+      "at": "2026-12-03 15:12:13",
+      "clarification": false,
+      "private": true,
+      "profile_lookup": null,
+      "public": true,
+      "role": "Маршрутизатор"
+    },
+    {
+      "run_id": "76ee95f07ecd4dca94bdcd0c5df09bcf",
+      "stage": "public",
+      "at": "2026-12-03 15:12:13",
+      "cached_tokens": 0,
+      "calls": 1,
+      "channel": "local_proxy",
+      "input_tokens": 144,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "ms": 3861,
+      "output_tokens": 26,
+      "reason": "references_valid",
+      "role": "Общий консультант",
+      "route": "OpenAI API",
+      "sources": [
+        {
+          "clause": "2.1",
+          "type": "public",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "run_id": "76ee95f07ecd4dca94bdcd0c5df09bcf",
+      "stage": "router",
+      "at": "2026-12-03 15:12:09",
+      "clarification": false,
+      "private": false,
+      "profile_lookup": null,
+      "public": true,
+      "role": "Маршрутизатор"
+    }
+  ]
+}

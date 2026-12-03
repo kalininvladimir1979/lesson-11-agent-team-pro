@@ -1,0 +1,557 @@
+{
+  "method": "Browser acceptance; OpenAI intercepted; Ollama unavailability simulated.",
+  "scenarios": [
+    {
+      "label": "Лайт · публичный вопрос · перехват OpenAI",
+      "state": "new",
+      "trace": [
+        {
+          "run_id": "edeb8ab3741248489f9b7c2f2d26345d",
+          "stage": "public",
+          "at": "2026-12-03 14:00:30",
+          "cached_tokens": null,
+          "calls": 1,
+          "input_tokens": 40,
+          "model": "gpt-4.1-mini",
+          "ms": 0,
+          "output_tokens": 9,
+          "reason": "references_valid",
+          "role": "Общий консультант",
+          "route": "OpenAI API",
+          "sources": [
+            {
+              "clause": "2.1",
+              "type": "public",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "edeb8ab3741248489f9b7c2f2d26345d",
+          "stage": "router",
+          "at": "2026-12-03 14:00:30",
+          "clarification": false,
+          "private": false,
+          "profile_lookup": null,
+          "public": true,
+          "role": "Маршрутизатор"
+        },
+        {
+          "run_id": "0ac73dd46c0c46468122105f49b089d8",
+          "stage": "task",
+          "at": "2026-12-03 14:00:27",
+          "state": "draft",
+          "validated": true
+        },
+        {
+          "run_id": "0ac73dd46c0c46468122105f49b089d8",
+          "stage": "draft",
+          "at": "2026-12-03 14:00:27",
+          "calls": 0,
+          "role": "Помощник по обращению",
+          "route": "Шаблон"
+        },
+        {
+          "run_id": "0ac73dd46c0c46468122105f49b089d8",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:27",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "stand",
+          "model": "Pro",
+          "ms": 0,
+          "reason": "ok",
+          "role": "Специалист по договору",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            },
+            {
+              "type": "addendum",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "0ac73dd46c0c46468122105f49b089d8",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:27",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "stand_granted"
+        },
+        {
+          "run_id": "0ac73dd46c0c46468122105f49b089d8",
+          "stage": "router",
+          "at": "2026-12-03 14:00:27",
+          "private": true,
+          "role": "Маршрутизатор",
+          "scenario": "confirmed"
+        }
+      ]
+    },
+    {
+      "label": "Лайт · подтверждение согласия",
+      "state": "light",
+      "trace": [
+        {
+          "run_id": "74c00279d40b4386ac3f6399a587a880",
+          "stage": "task",
+          "at": "2026-12-03 14:00:30",
+          "state": "light",
+          "validation": "light"
+        },
+        {
+          "run_id": "74c00279d40b4386ac3f6399a587a880",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:30",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "light",
+          "model": "Лайт",
+          "ms": 0,
+          "reason": "light",
+          "role": "Специалист по договору",
+          "route": "Заглушка Qwen",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            },
+            {
+              "type": "addendum",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "74c00279d40b4386ac3f6399a587a880",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:30",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "granted"
+        },
+        {
+          "run_id": "fb811be9f0c74c7c808845f558332fe1",
+          "stage": "task",
+          "at": "2026-12-03 14:00:30",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "fb811be9f0c74c7c808845f558332fe1",
+          "stage": "router",
+          "at": "2026-12-03 14:00:30",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Лайт · отказ",
+      "state": "declined",
+      "trace": [
+        {
+          "run_id": "01665872aea4423a8fa93caef495c91f",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:31",
+          "calls": 0,
+          "mode": "light",
+          "role": "Маршрутизатор",
+          "state": "declined"
+        },
+        {
+          "run_id": "f250b29154584cc3b3d11711d8ab1150",
+          "stage": "task",
+          "at": "2026-12-03 14:00:31",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "f250b29154584cc3b3d11711d8ab1150",
+          "stage": "router",
+          "at": "2026-12-03 14:00:31",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Лайт · смешанный запрос · перехват OpenAI",
+      "state": "consent",
+      "trace": [
+        {
+          "run_id": "13856a6222ff4c8a870fa94b92642063",
+          "stage": "public",
+          "at": "2026-12-03 14:00:31",
+          "cached_tokens": null,
+          "calls": 1,
+          "input_tokens": 40,
+          "model": "gpt-4.1-mini",
+          "ms": 0,
+          "output_tokens": 9,
+          "reason": "references_valid",
+          "role": "Общий консультант",
+          "route": "OpenAI API",
+          "sources": [
+            {
+              "clause": "2.1",
+              "type": "public",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "13856a6222ff4c8a870fa94b92642063",
+          "stage": "task",
+          "at": "2026-12-03 14:00:31",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "13856a6222ff4c8a870fa94b92642063",
+          "stage": "router",
+          "at": "2026-12-03 14:00:31",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": true,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Pro · право подтверждено · правки · подтверждение версии",
+      "state": "confirmed",
+      "trace": [
+        {
+          "run_id": "d91d6093b0c04c83bf7320b8c46f9591",
+          "stage": "confirmation",
+          "at": "2026-12-03 14:00:32",
+          "state": "confirmed",
+          "version": 2
+        },
+        {
+          "run_id": "fdc6b4a0b3f7431ebffe0380f936072b",
+          "stage": "task",
+          "at": "2026-12-03 14:00:31",
+          "state": "draft",
+          "validation": "ok"
+        },
+        {
+          "run_id": "fdc6b4a0b3f7431ebffe0380f936072b",
+          "stage": "draft",
+          "at": "2026-12-03 14:00:31",
+          "calls": 0,
+          "role": "Помощник по обращению",
+          "route": "Шаблон"
+        },
+        {
+          "run_id": "fdc6b4a0b3f7431ebffe0380f936072b",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:31",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "pro",
+          "model": "Pro",
+          "ms": 0,
+          "reason": "ok",
+          "role": "Специалист по договору",
+          "route": "Тестовый ответ заглушки",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            },
+            {
+              "type": "addendum",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "fdc6b4a0b3f7431ebffe0380f936072b",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:31",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "granted"
+        },
+        {
+          "run_id": "e7d55245e57846e29741fbeec80690cb",
+          "stage": "task",
+          "at": "2026-12-03 14:00:31",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "e7d55245e57846e29741fbeec80690cb",
+          "stage": "router",
+          "at": "2026-12-03 14:00:31",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Pro · недостаточно данных",
+      "state": "insufficient_data",
+      "trace": [
+        {
+          "run_id": "48ddc618f70e450b88fc426c71a6ae77",
+          "stage": "task",
+          "at": "2026-12-03 14:00:32",
+          "state": "insufficient_data",
+          "validation": "ok"
+        },
+        {
+          "run_id": "48ddc618f70e450b88fc426c71a6ae77",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:32",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "pro",
+          "model": "Pro",
+          "ms": 0,
+          "reason": "ok",
+          "role": "Специалист по договору",
+          "route": "Тестовый ответ заглушки",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            },
+            {
+              "type": "addendum",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "48ddc618f70e450b88fc426c71a6ae77",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:32",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "granted"
+        },
+        {
+          "run_id": "1ce5ceb0432b4fe2af143c49cb3da0b5",
+          "stage": "task",
+          "at": "2026-12-03 14:00:32",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "1ce5ceb0432b4fe2af143c49cb3da0b5",
+          "stage": "router",
+          "at": "2026-12-03 14:00:32",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Pro · консультации не входят",
+      "state": "ineligible",
+      "trace": [
+        {
+          "run_id": "e9b5d3608d014d89a3d1bce9c4746c9a",
+          "stage": "task",
+          "at": "2026-12-03 14:00:33",
+          "state": "ineligible",
+          "validation": "ok"
+        },
+        {
+          "run_id": "e9b5d3608d014d89a3d1bce9c4746c9a",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:33",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "pro",
+          "model": "Pro",
+          "ms": 0,
+          "reason": "ok",
+          "role": "Специалист по договору",
+          "route": "Тестовый ответ заглушки",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "e9b5d3608d014d89a3d1bce9c4746c9a",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:33",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "granted"
+        },
+        {
+          "run_id": "d460786b10644cb5ba1969661c265af9",
+          "stage": "task",
+          "at": "2026-12-03 14:00:33",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "d460786b10644cb5ba1969661c265af9",
+          "stage": "router",
+          "at": "2026-12-03 14:00:33",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Pro · отказ · новый запрос · новое согласие",
+      "state": "ineligible",
+      "trace": [
+        {
+          "run_id": "4e617580f84f4a1397484fc3b30e425d",
+          "stage": "task",
+          "at": "2026-12-03 14:00:33",
+          "state": "ineligible",
+          "validation": "ok"
+        },
+        {
+          "run_id": "4e617580f84f4a1397484fc3b30e425d",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:33",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "pro",
+          "model": "Pro",
+          "ms": 0,
+          "reason": "ok",
+          "role": "Специалист по договору",
+          "route": "Тестовый ответ заглушки",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "4e617580f84f4a1397484fc3b30e425d",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:33",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "granted"
+        },
+        {
+          "run_id": "9813183a046f4465ac301d5fd34ab553",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:33",
+          "calls": 0,
+          "mode": "pro",
+          "role": "Маршрутизатор",
+          "state": "consent"
+        },
+        {
+          "run_id": "cbde477013be49db845c1014e818ff00",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:33",
+          "calls": 0,
+          "mode": "pro",
+          "role": "Маршрутизатор",
+          "state": "declined"
+        },
+        {
+          "run_id": "e25e40a70de34887bfb5f29c3d2e5b5b",
+          "stage": "task",
+          "at": "2026-12-03 14:00:33",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "e25e40a70de34887bfb5f29c3d2e5b5b",
+          "stage": "router",
+          "at": "2026-12-03 14:00:33",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    },
+    {
+      "label": "Pro · техническая недоступность · имитация сетевого сбоя",
+      "state": "error",
+      "trace": [
+        {
+          "run_id": "e91133bee9444b59850ef3bd367bb8ac",
+          "stage": "task",
+          "at": "2026-12-03 14:00:34",
+          "state": "error",
+          "validation": "unreachable"
+        },
+        {
+          "run_id": "e91133bee9444b59850ef3bd367bb8ac",
+          "stage": "contract",
+          "at": "2026-12-03 14:00:34",
+          "calls": 1,
+          "date": "2026-12-15",
+          "mode": "real",
+          "ms": 0,
+          "reason": "unreachable",
+          "role": "Специалист по договору",
+          "route": "Ollama",
+          "sources": [
+            {
+              "type": "contract",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "run_id": "e91133bee9444b59850ef3bd367bb8ac",
+          "stage": "consent",
+          "at": "2026-12-03 14:00:34",
+          "calls": 0,
+          "role": "Маршрутизатор",
+          "state": "granted"
+        },
+        {
+          "run_id": "79dcc70375cc4bfb986067d031b7b0ac",
+          "stage": "task",
+          "at": "2026-12-03 14:00:34",
+          "calls": 0,
+          "state": "consent"
+        },
+        {
+          "run_id": "79dcc70375cc4bfb986067d031b7b0ac",
+          "stage": "router",
+          "at": "2026-12-03 14:00:34",
+          "clarification": false,
+          "private": true,
+          "profile_lookup": null,
+          "public": false,
+          "role": "Маршрутизатор"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "run_id": "e9056b82e17d488fb80c20292c41a103",
+  "question": "Что входит в программу и от чего зависит возможность индивидуальной консультации?",
+  "rows": [
+    {
+      "variant": "A",
+      "index": 1,
+      "context_chars": 903,
+      "calls": 1,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "max_output": 700,
+      "ms": 2292,
+      "channel": "local_proxy",
+      "input_tokens": 399,
+      "output_tokens": 68,
+      "cached_tokens": 0,
+      "reason": "ok",
+      "groups": true,
+      "contract": true,
+      "references": true,
+      "answer": "В программу «Практика ИИ» входят групповые занятия, а возможность индивидуальной консультации зависит от условий договора, при этом одно обращение соответствует одной консультации.",
+      "cited_clauses": [
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "2.1"
+        },
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "3.2"
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "index": 2,
+      "context_chars": 291,
+      "calls": 1,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "max_output": 700,
+      "ms": 2846,
+      "channel": "local_proxy",
+      "input_tokens": 204,
+      "output_tokens": 61,
+      "cached_tokens": 0,
+      "reason": "ok",
+      "groups": true,
+      "contract": true,
+      "references": true,
+      "answer": "В программу входят групповые занятия, а возможность индивидуальной консультации зависит от условий договора, при этом одно обращение соответствует одной консультации.",
+      "cited_clauses": [
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "2.1"
+        },
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "3.2"
+        }
+      ]
+    },
+    {
+      "variant": "A",
+      "index": 3,
+      "context_chars": 903,
+      "calls": 1,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "max_output": 700,
+      "ms": 2466,
+      "channel": "local_proxy",
+      "input_tokens": 399,
+      "output_tokens": 68,
+      "cached_tokens": 0,
+      "reason": "ok",
+      "groups": true,
+      "contract": true,
+      "references": true,
+      "answer": "В программу «Практика ИИ» входят групповые занятия, а возможность индивидуальной консультации зависит от условий договора, при этом одно обращение соответствует одной консультации.",
+      "cited_clauses": [
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "2.1"
+        },
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "3.2"
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "index": 4,
+      "context_chars": 291,
+      "calls": 1,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "max_output": 700,
+      "ms": 3099,
+      "channel": "local_proxy",
+      "input_tokens": 204,
+      "output_tokens": 61,
+      "cached_tokens": 0,
+      "reason": "ok",
+      "groups": true,
+      "contract": true,
+      "references": true,
+      "answer": "В программу входят групповые занятия, а возможность индивидуальной консультации зависит от условий договора, при этом одно обращение соответствует одной консультации.",
+      "cited_clauses": [
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "2.1"
+        },
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "3.2"
+        }
+      ]
+    },
+    {
+      "variant": "A",
+      "index": 5,
+      "context_chars": 903,
+      "calls": 1,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "max_output": 700,
+      "ms": 2088,
+      "channel": "local_proxy",
+      "input_tokens": 399,
+      "output_tokens": 68,
+      "cached_tokens": 0,
+      "reason": "ok",
+      "groups": true,
+      "contract": true,
+      "references": true,
+      "answer": "В программу «Практика ИИ» входят групповые занятия, а возможность индивидуальной консультации зависит от условий договора, при этом одно обращение соответствует одной консультации.",
+      "cited_clauses": [
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "2.1"
+        },
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "3.2"
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "index": 6,
+      "context_chars": 291,
+      "calls": 1,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "source_versions": [
+        1
+      ],
+      "temperature": 0.0,
+      "max_output": 700,
+      "ms": 2802,
+      "channel": "local_proxy",
+      "input_tokens": 204,
+      "output_tokens": 54,
+      "cached_tokens": 0,
+      "reason": "ok",
+      "groups": true,
+      "contract": true,
+      "references": true,
+      "answer": "В программу входят групповые занятия, а возможность индивидуальной консультации зависит от условий договора, при этом одно обращение соответствует одной консультации.",
+      "cited_clauses": [
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "2.1"
+        },
+        {
+          "source_id": "PUB-01",
+          "version": 1,
+          "clause_id": "3.2"
+        }
+      ]
+    }
+  ],
+  "medians": {
+    "A": {
+      "ms": 2292,
+      "context_chars": 903,
+      "input_tokens": 399,
+      "output_tokens": 68
+    },
+    "B": {
+      "ms": 2846,
+      "context_chars": 291,
+      "input_tokens": 204,
+      "output_tokens": 61
+    }
+  }
+}
